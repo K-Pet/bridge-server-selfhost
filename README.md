@@ -294,9 +294,12 @@ Playlists and play counts only come along if you restore
 
 ## Licences
 
-The Bridge server itself is proprietary. The image also includes
-open-source software, including Navidrome (GPL-3.0), s6-overlay (ISC) and
-FFmpeg. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and
+The Bridge server itself is proprietary and is licensed to you for
+self-hosting under the
+[Bridge Server Self-Hosted Software License](https://bridgemusic.app/legal/self-host-license):
+run it on your own hardware for your own library, at no charge. The image
+also includes open-source software, including Navidrome (GPL-3.0),
+s6-overlay (ISC) and FFmpeg. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and
 [licenses/](licenses/). A running server shows the same notices under
 **Settings → About → Open-source licences**.
 
